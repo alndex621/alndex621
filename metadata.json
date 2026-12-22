@@ -1,0 +1,6 @@
+{
+  "name": "Frutas do Horizonte",
+  "description": "RPG multiplayer 3D de aventura em ilhas com todas as frutas, estilos de luta, espadas, armas e maestria 600 liberados desde o início.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
